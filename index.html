@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Quiz sobre Harry Potter</title>
+        <meta name="description" content="Um quiz interativo para testar seus conhecimentos">
+        <meta name="author" content="Angelina Ávila">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Quiz interativo sobre Harry Potter</h1>
+            <p>Teste seus conhecimentos sobre Harry Potter e veja qual pontuação você consegue fazer!</p>
+        </header>
+        <main>
+            <!--Introdução-->
+            <section>
+                <h2>Sobre este quiz</h2>
+                <p>Este quiz foi desenvolvido para testar seus conhecimentos sobre <strong><abbr title="Obra de fantasia">Harry Potter</abbr></strong></p>
+                <p>Você encontrará vários tipos de perguntas, incluindo <em>múltipla escolha</em>, <em>texto</em> e <em>perguntas de data</em>.</p>
+                <p>Desafie-se com este quiz interativo. <br>Divirta-se!</p>
+            </section>
+            <!--Pergunta 1: múltipla escolha-->
+            <section>
+                <h2>Pergunta 1: Qual casa de Hogwarts é conhecida pela sua ambição como característica principal?</h2>
+                <form>
+                    <input type="radio" value="Grifinória" id="p1a" name="pergunta1">
+                    <label for="p1a">Grifinória</label><br>
+                    <input type="radio" value="Sonserina" id="p1b" name="pergunta1">
+                    <label for="p1b">Sonserina</label><br>
+                    <input type="radio" value="Lufa-Lufa" id="p1c" name="pergunta1">
+                    <label for="p1c">Lufa-Lufa</label><br>
+                    <input type="radio" value="Corvinal" id="p1d" name="pergunta1">
+                    <label for="p1d">Corvinal</label><br>
+                </form>
+            </section>
+            <!--Pergunta 2: texto-->
+            <section>
+                <h2>Pergunta 2: Em Hogwarts, a professora da matéria de transfiguração é _______</h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta...">
+                </form>
+            </section>
+            <!--Pergunta 3: texto-->
+            <section>
+                <h2>Pergunta 3: Diga o <abbr title="Palavra mágica">feitiço</abbr> que abre coisas fechadas:</h2>
+                <form>
+                    <input type="text" id="p3" name="pergunta3" placeholder="Digite sua resposta...">
+                </form>
+            </section>
+            <!--Pergunta 4: data-->
+            <section>
+                <h2>Pergunta 4: Quando foi lançado o primeiro filme de Harry Potter nos cinemas?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+            <!--Pergunta 5: seleção múltipla-->
+            <section>
+                <h2>Pergunta 5: Quais destas casas de Hogwarts tem mais protagonismo nos filmes de Harry Potter?</h2>
+                <form>
+                    <input type="checkbox" id="p5a" name="pergunta5" value="Corvinal">
+                    <label for="p5a">Corvinal</label><br>
+                    <input type="checkbox" id="p5b" name="pergunta5" value="Sonserina">
+                    <label for="p5b">Sonserina</label><br>
+                    <input type="checkbox" id="p5c" name="pergunta5" value="Grifinória">
+                    <label for="p5c">Grifinória</label><br>
+                    <input type="checkbox" id="p5d" name="pergunta5" value="Lufa-Lufa">
+                    <label for="p5d">Lufa-Lufa</label><br>
+                </form>
+            </section>
+            <!--Pergunta 6: upload de arquivo-->
+            <section>
+                <h2>Pergunta 6: Faça upload de um arquivo contendo a imagem da sua casa de Hogwarts:</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6">
+                </form>
+            </section>
+            <!--Pergunta 7: menu suspenso-->
+            <section>
+                <h2>Pergunta 7: Qual destas criaturas mágicas você gostaria de ter:</h2>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value="Dragão">Dragão</option>
+                        <option value="Hipogrifo">Hipogrifo</option>
+                        <option value="Acromântula">Acromântula</option>
+                        <option value="Pelúcio">Pelúcio</option>
+                    </select>
+                </form>
+            </section>
+            <!--Pergunta 8: imagem-->
+            <section>
+                <h2>Pergunta 8: Qual casa de Hogwarts é representada pelo animal na imagem abaixo?</h2>
+                <figure>
+                    <img src="./imagens/houseslytherin.png" alt="Imagem de uma casa de Hogwarts">
+                    <figcaption>Figura 1: Imagem de uma casa de Hogwarts</figcaption>
+                </figure>    
+                <input type="text" id="p8" name="pergunta8" placeholder="Digite sua resposta...">
+            </section>
+            <!--Tabela de Pontuação-->
+            <section>
+                <h2>Tabela de Pontuação</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Pontuação</th>
+                            <th>Avaliação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>0-2</td>
+                            <td>Não desista! Cada tentativa é uma oportunidade de aprender mais.</td>
+                        </tr>
+                        
+                        <tr>
+                        <td>3-4</td>
+                            <td>Da pra melhorar, continue tentando, está indo bem.</td>
+                        </tr>
+                        <tr>
+                            <td>5-7</td>
+                            <td>Bom! Você foi bem, seu conhecimento sobre Harry Potter está satisfatório.</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Ótimo! Você está muito por dentro quando se trata de Harry Potter!</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Parabéns!!! Você sabe de TUDO mesmo sobre o universo de Harry Potter.</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Boa sorte na próxima! Mas o mais importante é a diversão.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </section>
+            <!--Lista de Respostas-->
+            <section>
+                <h2>Verifique suas respostas</h2>
+                <details>
+                    <summary>Clique aqui para ver as resapostas!</summary>
+                    <ol>
+                        <li>Sonserina</li>
+                        <li>Minerva McGonagall</li>
+                        <li>Alohomora</li>
+                        <li>16/11/2001</li>
+                        <li>Sonserina, Grifinória</li>
+                        <li>Arquivo de sua escolha</li>
+                        <li>Criatura de sua escolha</li>
+                        <li>Sonserina</li>
+                    </ol>
+                </details>
+            </section>
+            <!--Formulário de Feedback-->
+            <section>
+                <h2>Nos dê o seu feedback</h2>
+                <form>
+                    <fieldset>
+                        <legend>Informações de contato</legend>
+                        <label for="name">Name:</label>
+                        <input type="text" name="name" id="name"><br>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email"><br>
+                        <label for="comments">Comentários:</label><br>
+                        <textarea name="comments" id="comments" rows="4" cols="50" placeholder="Digite seus comentários..."></textarea><br>
+                        <button onclick="alert('FEEDBACK ENVIADO')">Envie seu feedback</button>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p class="paragrafo-footer">&lt Este é um projeto de fã, sem afiliação oficial com Harry Potter ou seus criadores.</p>
+            <p class="paragrafo-footer">Para conhecer mais sobre mim <a href="https://google.com" target="_blank">clique aqui</a></p>
+        </footer>
+    </body>
+</html>
